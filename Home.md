@@ -2,6 +2,7 @@
 
 List of items needed to get a new plane up and running:
 
+* Install LCM version 0.90.  Do **not** install a more recent version.
 * git clone flight repo
 * rename "flight" to "realtime"
 * [Install-mavconn / mavlink](https://github.com/andybarry/flight/wiki/Install-mavconn---mavlink)
