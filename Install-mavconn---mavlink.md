@@ -33,6 +33,5 @@ Edit mavconn/cmake/FindMAVLINK.cmake to include this directory:
 mkdir build
 cd build
 cmake -D CMAKE_BUILD_TYPE=Release ..
-make -j4
-sudo make install
+make mavconn-bridge-serial
 ````
