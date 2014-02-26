@@ -18,7 +18,7 @@ make -j4
     * Passwd: listed on an email from Adam on 2/21/11, search for "The RRBT code is in Fixie/fixie/rrbt"
 
 * Work on external_libs/common/ to get **eigen-utils** to build (make clean then make)
-* Insert **#include <unistd.h>** at the top of:
+* Insert **#include \<unistd.h\>** at the top of:
     * drivers/microstrain_comm/src/microstarin_comm.cpp
     * drivers/vicon/src/vicon_client.cpp
     * fixie_utils/lcm-serial-tunnel/src/lcm-serial-tunnel.cpp
