@@ -4,7 +4,7 @@ sudo apt-get install subversion build-essential cmake libglib2.0-dev python-dev 
 ````
 
 Also:
-    libeigen3-dev
+````sudo apt-get install libeigen3-dev````
 
 * Build:
 ````
