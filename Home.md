@@ -4,7 +4,7 @@ List of items needed to get a new plane up and running:
 
 * git clone flight repo
 * rename "flight" to "realtime"
-* Install mavlink / mav
+* [Install-mavconn / mavlink](https://github.com/andybarry/flight/wiki/Install-mavconn---mavlink)
 * Install Fixie
 * Install firefly-mv utils: https://github.com/andybarry/firefly-mv or https://github.com/nzjrs/firefly-mv
 * Setup timesync
