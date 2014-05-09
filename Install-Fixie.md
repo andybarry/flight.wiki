@@ -25,9 +25,13 @@ mv external_libs/libbot2/trunk/* external_libs/libbot2/
     * drivers/microstrain_comm/src/microstarin_comm.cpp
     * drivers/vicon/src/vicon_client.cpp
     * fixie_utils/lcm-serial-tunnel/src/lcm-serial-tunnel.cpp
-* Run "make -j" in
-** ````depends/opencv-lastest-pod````
-** ````depends/Eigen_pod````
+
+* Run make for externals:
+
+````
+make -C depends/opencv-latest-pod
+make -C depends/Eigen_pod
+````
 
 * Add symlink to lcmtypes_plane_rlg.pc in **build/lib/pkgconfig**:
 ````
