@@ -10,6 +10,8 @@ Also:
     * Username: abarry
     * Passwd: listed on an email from Adam on 2/21/11, search for "The RRBT code is in Fixie/fixie/rrbt"
 
+EDIT: but mav-state-estimator must be at revision 136.
+
 ````
 svn co https://svn.csail.mit.edu/Fixie -r 611
 ````
