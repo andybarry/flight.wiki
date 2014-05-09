@@ -14,7 +14,9 @@ Also:
 
 * Update for libbot directory tree:
 
-````mv external_libs/libbot2/trunk/* external_libs/libbot2/````
+````
+mv external_libs/libbot2/trunk/* external_libs/libbot2/
+````
 
 * Work on external_libs/common/ to get **eigen-utils** to build (make clean then make)
 * Insert **#include \<unistd.h\>** at the top of:
