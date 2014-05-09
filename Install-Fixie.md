@@ -53,3 +53,10 @@ sed -i 's/dsm_direct/#dsm_direct/g' drivers/tobuild.txt
 sed -i 's/hokuyo/#hokuyo/g' drivers/tobuild.txt
 sed -i 's/scanmatch/#scanmatch/g' mav/mav-mapping/tobuild.txt
 ````
+
+* Patch in my patchfile for the state estimator:
+
+````
+cd mav/mav-state-estimator
+
+`````
