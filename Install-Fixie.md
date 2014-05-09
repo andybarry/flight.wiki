@@ -38,7 +38,10 @@ make -C depends/Eigen_pod
 ln -s /home/$USER/realtime/LCM/lcmtypes_plane_rlg.pc .
 ````
 
-* Edit lcmtypes_plane_rlg.pc to use your username.
+* Edit lcmtypes_plane_rlg.pc to use your username:
+````
+sed -i 's/odroid/abarry/g' /home/$USER/realtime/LCM/lcmtypes_plane_rlg.pc
+````
 
 * Comment out (in the tobuild.txt file):
     * drivers/hokuyo
