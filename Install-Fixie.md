@@ -45,5 +45,14 @@ sed -i 's/odroid/abarry/g' /home/$USER/realtime/LCM/lcmtypes_plane_rlg.pc
 
 * Comment out (in the tobuild.txt file):
     * drivers/hokuyo
+````
+sed -i 's/hokuyo/#hokuyo/g' drivers/tobuild.txt
+````
     * drivers/dsm_direct
+````
+sed -i 's/dsm_direct/#dsm_direct/g' drivers/tobuild.txt
+````
     * mav/mav-maping/scanmatch
+````
+sed -i 's/scanmatch/#scanmatch/g' mav/mav-mapping/tobuild.txt
+````
