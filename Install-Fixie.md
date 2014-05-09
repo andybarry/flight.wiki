@@ -25,7 +25,7 @@ make -j4
 * Run "make" in **depends/opencv-lastest-pod**
 * Add symlink to lcmtypes_plane_rlg.pc in **build/lib/pkgconfig**:
 ````
-ln -s /home/odroid/realtime/LCM/lcmtypes_plane_rlg.pc .
+ln -s /home/$USER/realtime/LCM/lcmtypes_plane_rlg.pc .
 ````
 
 * Comment out (in the tobuild.txt file):
