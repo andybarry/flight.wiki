@@ -21,7 +21,7 @@ Also:
     * drivers/microstrain_comm/src/microstarin_comm.cpp
     * drivers/vicon/src/vicon_client.cpp
     * fixie_utils/lcm-serial-tunnel/src/lcm-serial-tunnel.cpp
-* Run "make" in **depends/opencv-lastest-pod**
+* Run "make -j" in **depends/opencv-lastest-pod**
 * Add symlink to lcmtypes_plane_rlg.pc in **build/lib/pkgconfig**:
 ````
 ln -s /home/$USER/realtime/LCM/lcmtypes_plane_rlg.pc .
