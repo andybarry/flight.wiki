@@ -10,11 +10,10 @@ Also:
     * Username: abarry
     * Passwd: listed on an email from Adam on 2/21/11, search for "The RRBT code is in Fixie/fixie/rrbt"
 
-    svn co https://svn.csail.mit.edu/Fixie -r 611
+````svn co https://svn.csail.mit.edu/Fixie -r 611````
 
 * Update for libbot directory tree
-
-    mv external_libs/libbot2/trunk/* external_libs/libbot2/
+````mv external_libs/libbot2/trunk/* external_libs/libbot2/````
 
 * Work on external_libs/common/ to get **eigen-utils** to build (make clean then make)
 * Insert **#include \<unistd.h\>** at the top of:
