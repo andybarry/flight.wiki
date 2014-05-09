@@ -28,6 +28,8 @@ make -j4
 ln -s /home/$USER/realtime/LCM/lcmtypes_plane_rlg.pc .
 ````
 
+* Edit lcmtypes_plane_rlg.pc to use your username.
+
 * Comment out (in the tobuild.txt file):
     * drivers/hokuyo
     * drivers/dsm_direct
