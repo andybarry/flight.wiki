@@ -10,7 +10,9 @@ Also:
     * Username: abarry
     * Passwd: listed on an email from Adam on 2/21/11, search for "The RRBT code is in Fixie/fixie/rrbt"
 
-````svn co https://svn.csail.mit.edu/Fixie -r 611````
+````
+svn co https://svn.csail.mit.edu/Fixie -r 611
+````
 
 * Update for libbot directory tree:
 
