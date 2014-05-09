@@ -54,11 +54,7 @@ sed -i 's/odroid/abarry/g' /home/$USER/realtime/LCM/lcmtypes_plane_rlg.pc
 sed -i 's/dsm_direct/#dsm_direct/g' drivers/tobuild.txt
 sed -i 's/hokuyo/#hokuyo/g' drivers/tobuild.txt
 sed -i 's/scanmatch/#scanmatch/g' mav/mav-mapping/tobuild.txt
+sed -i 's/isam_slam/#isam_slam/g' mav/mav-mapping/tobuild.txt
+sed -i 's/mav-mapping-utils/#mav-mapping-utils/g' mav/mav-mapping/tobuild.txt
 ````
 
-* Patch in my patchfile for the state estimator:
-
-````
-cd mav/mav-state-estimator
-
-`````
