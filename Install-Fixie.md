@@ -32,9 +32,9 @@ make -C depends/opencv-latest-pod
 make -C depends/Eigen_pod
 ````
 
-* Add symlink to lcmtypes_plane_rlg.pc in **build/lib/pkgconfig**:
+* Add symlink to lcmtypes_plane_rlg.pc in __build/lib/pkgconfig__:
 ````
-ln -s /home/$USER/realtime/LCM/lcmtypes_plane_rlg.pc .
+ln -sf /home/$USER/realtime/LCM/lcmtypes_plane_rlg.pc /home/$USER/Fixie/build/lib/pkgconfig
 ````
 
 * Edit lcmtypes_plane_rlg.pc to use your username:
