@@ -8,9 +8,6 @@ List of items needed to get a new plane up and running:
 * [Install-mavconn / mavlink](https://github.com/andybarry/flight/wiki/Install-mavconn---mavlink)
 * [Install Fixie](https://github.com/andybarry/flight/wiki/Install-Fixie)
 * Install firefly-mv utils: https://github.com/andybarry/firefly-mv or https://github.com/nzjrs/firefly-mv
-* Install libbot globally
-
-`svn checkout http://libbot.googlecode.com/svn/ libbot-read-only`
-
+* [Install libbot globally](https://github.com/andybarry/flight/wiki/Install-libbot)
 * Setup timesync
 * Add startup file to system startup
