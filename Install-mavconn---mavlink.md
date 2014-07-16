@@ -4,7 +4,7 @@ cd mavlink
 mkdir build
 cmake ..
 make
-make install
+sudo make install
 ````
 
 
