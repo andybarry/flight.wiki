@@ -15,12 +15,12 @@ sudo apt-get install subversion autopoint gtk-doc-tools \
 git build-essential cmake libglib2.0-dev libgtop2-dev \
 gpsd libgps-dev libboost-all-dev libgsl0-dev \
 libusb-1.0-0-dev libv4l-dev libv4l-0 \
-libgtop2-dev libaio-dev libgtk2.0-dev pkg-config
+libgtop2-dev libaio-dev libgtk2.0-dev pkg-config libglibmm-2.4-dev
 ````
 
-Also:
+You may have to add a symlink:
 ````
-sudo apt-get install libglibmm-2.4-dev
+sudo ln -s /usr/lib/x86_64-linux-gnu/libboost_program_options.so /usr/lib/libboost_program_options-mt.so
 ````
 
 ````
