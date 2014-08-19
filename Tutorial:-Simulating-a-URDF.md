@@ -2,7 +2,7 @@
 
   `r = RigidBodyManipulator('urdf/robots/TBSC_assembly_urdf2.URDF')`
 
-2. Create a visualizer object:
+2. Create a [visualizer](http://drake002.csail.mit.edu/drake/doxygen/class_visualizer.html) object:
 
   `v = r.constructVisualizer`
 
