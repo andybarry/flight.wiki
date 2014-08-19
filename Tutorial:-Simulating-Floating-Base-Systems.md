@@ -12,7 +12,7 @@ I'm assuming you have already [loaded and simluated your URDF](https://github.co
 
 3. To make our simulation more exciting, let's add an initial velocity.  In Drake, we always list states in this order: `state1 state2 state1_dot state2_dot`.  So for a floating base model, you have `(x, y, z, roll, pitch, yaw, other_state1, other_state2, x_dot, y_dot, z_dot, roll_dot...)`
 
-  Add an inital velocity in x (in this case, I have 3 extra states)
+  Add an inital velocity in **x0** (in this case, I have 3 extra states):
 
   `x0 = [0; 0; 0; 0; 0; 0; 0; 0; 0; 5; 0; 0; 0; 0; 0; 0; 0; 0]`
 
