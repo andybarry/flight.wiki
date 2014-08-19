@@ -34,13 +34,3 @@ x =
 6. Visualize the output:
 
   `v.playback(xtraj)`
-
-7. In my example, that's pretty boring.  Let's add an initial velocity:
-
-  `x0 = [0; 0; 0; 5; 0; 0]`
-
-8. Simulate and visualize again:
-
-  `[ytraj, xtraj] = r.simulate([0 1], x0)`
-
-  `v.playback(xtraj)`
