@@ -1,0 +1,1 @@
+[Main installation instructions](https://github.com/mitdrc/pronto-distro) work, although right now I'm on a forked dev branch.
