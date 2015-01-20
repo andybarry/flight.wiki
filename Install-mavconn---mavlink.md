@@ -26,7 +26,7 @@ sudo ln -s /usr/lib/x86_64-linux-gnu/libboost_program_options.so /usr/lib/libboo
 ````
 cd mavconn
 ````
-Edit mavconn/cmake/FindMAVLINK.cmake to include this directory:
+Edit **mavconn/cmake/FindMAVLINK.cmake** to include this directory:
 ````
     /home/odroid/mav/mavlink/build/include/v1.0/
 ````
