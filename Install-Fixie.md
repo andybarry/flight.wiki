@@ -21,7 +21,7 @@ mv external_libs/libbot2/trunk/* external_libs/libbot2/
 
 * Work on external_libs/common/ to get **eigen-utils** to build (make clean then make)
 * Insert **#include \<unistd.h\>** at the top of:
-    * drivers/microstrain_comm/src/microstarin_comm.cpp
+    * drivers/microstrain_comm/src/microstrain_comm.cpp
     * drivers/vicon/src/vicon_client.cpp
     * fixie_utils/lcm-serial-tunnel/src/lcm-serial-tunnel.cpp
 
