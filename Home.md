@@ -30,8 +30,7 @@ Setup gtest:
 
 ````
 cd ../externals/gtest
-autoreconf -i
-./configure
+cmake .
 make
 ````
 
