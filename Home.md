@@ -12,3 +12,15 @@ List of items needed to get a new plane up and running:
 * [Install libbot globally](https://github.com/andybarry/flight/wiki/Install-libbot)
 * Setup timesync
 * Add startup file to system startup
+
+## Compiling
+Change into the main directory (which you already renamed to "realtime":
+
+`cd realtime`
+
+Build LCM types:
+
+````
+cd LCM
+./build
+````
