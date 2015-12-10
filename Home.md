@@ -12,6 +12,7 @@ List of items needed to get a new plane up and running:
 * [Install libbot globally](https://github.com/andybarry/flight/wiki/Install-libbot)
 * Setup timesync
 * Add startup file to system startup
+* Install autotools: `sudo apt-get install autotools-dev`
 
 ## Compiling
 Change into the main directory (which you already renamed to "realtime"):
@@ -24,6 +25,13 @@ Build LCM types:
 cd LCM
 ./build
 ````
+
+Setup gtest:
+
+````
+cd ../externals/gtest
+autoreconf -i
+
 
 Now go back to the main directory and build everything:
 
