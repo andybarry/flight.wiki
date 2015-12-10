@@ -1,4 +1,4 @@
-First install mavlink
+First install mavlink from here: https://pixhawk.ethz.ch/software/mavconn/start.  Note that although their instructions do not say, you need to do this before installing MAVCONN:
 ````
 cd mavlink
 mkdir build
@@ -8,7 +8,7 @@ sudo make install
 ````
 
 
-From here: https://pixhawk.ethz.ch/software/mavconn/start
+Here are copied the prereqs (copied from the MAVLINK instructions):
 
 ````
 sudo apt-get install subversion autopoint gtk-doc-tools \
