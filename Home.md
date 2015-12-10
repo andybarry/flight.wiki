@@ -31,11 +31,14 @@ Setup gtest:
 ````
 cd ../externals/gtest
 autoreconf -i
+./configure
+make
+````
 
 
 Now go back to the main directory and build everything:
 
 ````
-cd ..
+cd ../..
 ./build-all -j
 ````
