@@ -2,6 +2,7 @@ First install mavlink from here: https://pixhawk.ethz.ch/software/mavconn/start.
 ````
 cd mavlink
 mkdir build
+cd build
 cmake ..
 make
 sudo make install
