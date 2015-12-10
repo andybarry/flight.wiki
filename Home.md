@@ -25,14 +25,9 @@ cd LCM
 ./build
 ````
 
-Now go back to the main directory:
+Now go back to the main directory and build everything:
 
 ````
 cd ..
-````
-
-and build everything:
-
-````
 ./build-all -j
 ````
