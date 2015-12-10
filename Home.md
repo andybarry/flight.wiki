@@ -14,7 +14,7 @@ List of items needed to get a new plane up and running:
 * Add startup file to system startup
 
 ## Compiling
-Change into the main directory (which you already renamed to "realtime":
+Change into the main directory (which you already renamed to "realtime"):
 
 `cd realtime`
 
