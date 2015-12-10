@@ -34,14 +34,6 @@ cmake .
 make
 ````
 
-Select your architecture:
-````
-cd ../../sensors/stereo
-````
-* If you are on ARM: `cp Makefile.arm Makefile`
-* If you are on x86 / Intel: `cp Makefile-intel Makefile`
-
-
 Now go back to the main directory and build everything:
 
 ````
