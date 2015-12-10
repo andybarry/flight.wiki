@@ -24,3 +24,15 @@ Build LCM types:
 cd LCM
 ./build
 ````
+
+Now go back to the main directory:
+
+````
+cd ..
+````
+
+and build everything:
+
+````
+./build-all -j
+````
