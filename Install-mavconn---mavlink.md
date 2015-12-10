@@ -1,4 +1,9 @@
 First install mavlink from here: https://pixhawk.ethz.ch/software/mavconn/start.  Note that although their instructions do not say, you need to do this before installing MAVCONN:
+
+Also note: the most recent versions seem to have compile errors.  I'm using:
+mavlink: df1bd0aae42ccc3664e8f38c0bc9ce217f282c34 (Feb 5, 2013)
+mavconn: 1ee6e94feefb1376a3a42b90ce0a67e1f9469479 (Feb 18, 2013)
+
 ````
 cd mavlink
 mkdir build
