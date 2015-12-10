@@ -40,3 +40,7 @@ Now go back to the main directory and build everything:
 cd ../..
 ./build-all -j
 ````
+
+## Running
+* Aircraft: `bot-procman-sheriff -l $HOME/realtime/config/bot-procman-flight.cfg`
+* Desktop/simulation: `bot-procman-sheriff -l $HOME/realtime/config/bot-procman-desktop.cfg`
