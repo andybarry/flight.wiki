@@ -1,5 +1,5 @@
 ````
-svn checkout http://libbot.googlecode.com/svn/ libbot-read-only
-cd libbot-read-only/trunk/
+git clone git@github.com:RobotLocomotion/libbot.git
+cd libbot
 sudo make BUILD_PREFIX=/usr/local -j
 ````
